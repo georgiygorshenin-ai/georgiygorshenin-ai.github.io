@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11131b">
+  <meta name="description" content="MIDI Craft — мобильный MIDI-редактор для создания и редактирования музыки.">
+  <title>MIDI Craft — мобильный MIDI-редактор</title>
+  <style>
+    :root{color-scheme:dark;--bg:#10121a;--panel:#171a25;--line:#2a2e3d;--text:#f1f3fa;--muted:#a2a8bb;--accent:#a78bfa;--accent2:#65d5c4}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 80% 0%,rgba(113,86,190,.19),transparent 42%),radial-gradient(ellipse at 5% 90%,rgba(52,151,143,.10),transparent 38%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit}
+    .wrap{width:min(980px,calc(100% - 40px));margin:auto}
+    header{padding:26px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.02em}
+    .mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,#8b70df,#4a9e9c);display:grid;place-items:center;box-shadow:0 8px 28px #0005}
+    .mark svg{width:22px;height:22px}
+    main{padding:clamp(64px,12vw,126px) 0 84px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--accent2);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--accent2);box-shadow:0 0 14px var(--accent2)}
+    h1{max-width:760px;margin:18px 0 20px;font-size:clamp(42px,8vw,76px);line-height:1.04;letter-spacing:-.055em}
+    h1 span{background:linear-gradient(100deg,#c5b4ff 8%,#75d9cb 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{max-width:650px;color:var(--muted);font-size:clamp(17px,2.4vw,20px);line-height:1.7}
+    .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
+    .link{display:inline-flex;align-items:center;gap:10px;padding:13px 17px;border:1px solid var(--line);border-radius:13px;background:rgba(23,26,37,.8);text-decoration:none;font-weight:600;transition:.18s ease}
+    .link:hover{border-color:#77709f;transform:translateY(-2px);background:#1c2030}
+    .link.primary{border-color:transparent;background:linear-gradient(110deg,#725bb8,#367f7b)}
+    .link svg{width:18px;height:18px}
+    .note{margin-top:76px;padding:22px 24px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(120deg,rgba(167,139,250,.07),rgba(101,213,196,.035));max-width:690px}
+    .note strong{display:block;margin-bottom:5px}
+    .note p{margin:0;color:var(--muted);font-size:14px}
+    footer{border-top:1px solid rgba(255,255,255,.07);padding:24px 0 34px;color:var(--muted);font-size:13px}
+    footer .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,980px)}.links{flex-direction:column;align-items:stretch}.link{justify-content:center}.note{margin-top:54px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap brand">
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5m4 14V9m4 10V3m4 16v-8m4 8V6"/><path d="M2 19h20"/></svg>
+      </div>
+      <span>MIDI Craft</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="eyebrow"><span class="dot"></span> МОБИЛЬНАЯ МУЗЫКАЛЬНАЯ СТУДИЯ</div>
+    <h1>Создавай музыку.<br><span>Где угодно.</span></h1>
+    <p class="lead">MIDI Craft — мобильный MIDI-редактор для создания и редактирования музыкальных композиций. Пиано-ролл, паттерны, инструменты и эффекты — в одном приложении.</p>
+    <div class="links">
+      <a class="link primary" href="privacy.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v6h5M10 14h6m-6 4h6"/></svg>
+        Политика конфиденциальности
+      </a>
+      <a class="link" href="mailto:midicraftexe@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        Связаться с разработчиком
+      </a>
+      <a class="link" href="app-ads.txt">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10l4 4v14H7z"/><path d="M17 3v5h4M10 13h8m-8 4h8"/></svg>
+        app-ads.txt
+      </a>
+    </div>
+    <section class="note">
+      <strong>Разработчик</strong>
+      <p>Горшенин Георгий Юрьевич<br><a href="mailto:midicraftexe@gmail.com">midicraftexe@gmail.com</a></p>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <span>© 2026 MIDI Craft</span>
+      <span>Сделано для тех, кто создаёт музыку.</span>
+    </div>
+  </footer>
+</body>
+</html>
