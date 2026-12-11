@@ -13,7 +13,11 @@
     a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
     header{border-bottom:1px solid rgba(255,255,255,.07);padding:22px 0}
     .wrap{width:min(850px,calc(100% - 36px));margin:auto}
+    header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
     .brand{font-weight:700;letter-spacing:.02em}
+    .lang-switch{display:inline-flex;align-items:center;gap:3px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+    .lang-switch a{display:inline-block;padding:5px 11px;border-radius:999px;color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.04em}
+    .lang-switch a[aria-current="page"]{background:var(--accent);color:#171522}
     .brand a{color:var(--text)}
     main{padding:46px 0 86px}
     .back{display:inline-block;color:var(--muted);font-size:13px;margin-bottom:25px}
@@ -33,7 +37,7 @@
   </style>
 </head>
 <body>
-  <header><div class="wrap brand"><a href="index.html">MIDI Craft</a></div></header>
+  <header><div class="wrap"><div class="brand"><a href="index.html">MIDI Craft</a></div><nav class="lang-switch" aria-label="Language"><a href="privacy.html" aria-current="page">RU</a><a href="privacy-en.html">EN</a></nav></div></header>
   <main class="wrap">
     <a class="back" href="index.html">← На главную</a>
     <div class="kicker">Документы и конфиденциальность</div>
