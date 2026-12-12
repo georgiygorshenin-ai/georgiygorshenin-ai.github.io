@@ -39,12 +39,14 @@
     .gallery-head p{max-width:640px;margin:0;color:var(--muted);font-size:15px}
     .screens-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
     .screen-card{min-width:0;padding:16px 14px 18px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(155deg,rgba(27,31,46,.92),rgba(20,23,34,.88));text-align:center}
-    .screen-visual{min-height:270px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:13px;background:radial-gradient(ellipse at 50% 42%,rgba(113,86,190,.12),transparent 68%)}
-    .screen-visual img{display:block;width:min(100%,250px);height:auto;object-fit:contain;filter:drop-shadow(0 12px 20px rgba(0,0,0,.32))}
+    .screen-visual{min-height:380px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:13px;background:radial-gradient(ellipse at 50% 42%,rgba(113,86,190,.12),transparent 68%)}
+    .phone-frame{position:relative;width:min(100%,160px);padding:7px;border:1px solid rgba(180,192,218,.58);border-radius:30px;background:linear-gradient(145deg,#2c3447,#090d18 38%,#20283a);box-shadow:0 12px 24px rgba(0,0,0,.32),inset 0 0 0 2px rgba(255,255,255,.06)}
+    .phone-frame:before{content:"";display:block;width:34px;height:5px;border-radius:99px;background:#3d465b;margin:2px auto 7px;box-shadow:0 0 0 1px rgba(255,255,255,.03)}
+    .phone-frame img{display:block;width:100%;height:auto;object-fit:contain;border-radius:17px;filter:none}
     .screen-card h3{margin:15px 0 5px;font-size:17px;line-height:1.3;letter-spacing:-.015em}
     .screen-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
-    @media(max-width:760px){.screens-grid{gap:12px}.screen-card{padding:12px 10px 15px}.screen-visual{min-height:230px}}
-    @media(max-width:560px){.wrap{width:min(100% - 30px,980px)}.links{flex-direction:column;align-items:stretch}.link{justify-content:center}.note{margin-top:54px}.gallery{padding:58px 0 6px}.screens-grid{grid-auto-flow:column;grid-auto-columns:minmax(0,78%);grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 2px 14px}.screen-card{scroll-snap-align:start}.screen-visual{min-height:250px}.screen-visual img{width:min(100%,210px)}}
+    @media(max-width:760px){.screens-grid{gap:12px}.screen-card{padding:12px 10px 15px}.screen-visual{min-height:390px}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,980px)}.links{flex-direction:column;align-items:stretch}.link{justify-content:center}.note{margin-top:54px}.gallery{padding:58px 0 6px}.screens-grid{grid-auto-flow:column;grid-auto-columns:minmax(0,78%);grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 2px 14px}.screen-card{scroll-snap-align:start}.screen-visual{min-height:390px}.phone-frame{width:min(100%,160px)}}
   </style>
 </head>
 <body>
@@ -79,21 +81,21 @@
       <div class="screens-grid">
         <article class="screen-card">
           <div class="screen-visual">
-            <img src="images/arrangement-phone.webp" alt="MIDI Craft — экран аранжировки с цветными музыкальными паттернами" loading="lazy" decoding="async">
+            <div class="phone-frame"><img src="images/arrangement-phone.webp" alt="MIDI Craft — экран аранжировки с цветными музыкальными паттернами" loading="lazy" decoding="async"></div>
           </div>
           <h3>Паттерны и аранжировка</h3>
           <p>Собирай композицию из музыкальных фрагментов и управляй дорожками.</p>
         </article>
         <article class="screen-card">
           <div class="screen-visual">
-            <img src="images/mixer-phone.webp" alt="MIDI Craft — общий микшер с регулировкой громкости дорожек" loading="lazy" decoding="async">
+            <div class="phone-frame"><img src="images/mixer-phone.webp" alt="MIDI Craft — общий микшер с регулировкой громкости дорожек" loading="lazy" decoding="async"></div>
           </div>
           <h3>Общий микшер</h3>
           <p>Настраивай громкость отдельных дорожек и баланс всей композиции.</p>
         </article>
         <article class="screen-card">
           <div class="screen-visual">
-            <img src="images/drum-editor-phone.webp" alt="MIDI Craft — редактор ударных с ритмической сеткой" loading="lazy" decoding="async">
+            <div class="phone-frame"><img src="images/drum-editor-phone.webp" alt="MIDI Craft — редактор ударных с ритмической сеткой" loading="lazy" decoding="async"></div>
           </div>
           <h3>Редактор ударных</h3>
           <p>Расставляй удары по сетке и создавай ритмические партии.</p>
