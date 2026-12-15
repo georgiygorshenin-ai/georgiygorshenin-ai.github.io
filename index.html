@@ -49,6 +49,17 @@
     .screen-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
     @media(max-width:760px){.screens-grid{gap:12px}.screen-card{padding:12px 10px 15px}.screen-visual img{width:min(100%,280px)}}
     @media(max-width:560px){.wrap{width:min(100% - 30px,980px)}.links{flex-direction:column;align-items:stretch}.link{justify-content:center}.note{margin-top:54px}.gallery{padding:58px 0 6px}.screens-grid{grid-auto-flow:column;grid-auto-columns:minmax(0,84%);grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 2px 14px}.screen-card{scroll-snap-align:start}.screen-visual img{width:min(100%,300px)}}
+    .download-panel{display:flex;align-items:center;justify-content:space-between;gap:24px;max-width:690px;margin-top:30px;padding:20px 24px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(120deg,rgba(167,139,250,.10),rgba(101,213,196,.055))}
+    .download-copy{min-width:0}
+    .download-kicker{font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--accent2)}
+    .download-panel h2{margin:5px 0 7px;font-size:24px;line-height:1.2;letter-spacing:-.025em}
+    .download-panel p{margin:0 0 16px;color:var(--muted);font-size:14px}
+    .store-button{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:12px;background:linear-gradient(110deg,#725bb8,#367f7b);color:white;text-decoration:none;font-weight:700}
+    .store-button:hover{filter:brightness(1.12)}
+    .store-button svg{width:20px;height:20px;flex-shrink:0}
+    .download-qr{flex:0 0 152px;text-align:center;text-decoration:none;color:var(--muted);font-size:11px;line-height:1.4}
+    .download-qr img{display:block;width:144px;height:144px;margin:0 auto 7px;border-radius:8px;background:white}
+    @media(max-width:560px){.download-panel{padding:18px;gap:15px;flex-wrap:wrap}.download-copy{flex:1 1 190px}.download-qr{margin:0 auto}.store-button{justify-content:center;width:100%}}
   </style>
 </head>
 <body>
@@ -70,8 +81,17 @@
     <div class="eyebrow"><span class="dot"></span> МОБИЛЬНАЯ МУЗЫКАЛЬНАЯ СТУДИЯ</div>
     <h1>Создавай музыку.<br><span>Где угодно.</span></h1>
     <p class="lead">MIDI Craft — мобильный MIDI-редактор для создания и редактирования музыкальных композиций. Пиано-ролл, паттерны, инструменты и эффекты — в одном приложении.</p>
+    <section class="download-panel" aria-labelledby="download-title">
+      <div class="download-copy">
+        <div class="download-kicker">Android · RuStore</div>
+        <h2 id="download-title">Скачать MIDI Craft</h2>
+        <p>Установи приложение для Android из RuStore.</p>
+        <a class="store-button" href="https://www.rustore.ru/catalog/app/com.example.midicraft"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>Скачать в RuStore</a>
+      </div>
+      <a class="download-qr" href="https://www.rustore.ru/catalog/app/com.example.midicraft"><img src="images/rustore-qr.svg" width="144" height="144" alt="QR-код MIDI Craft в RuStore">Наведи камеру телефона</a>
+    </section>
     <div class="links">
-      <a class="link primary" href="privacy.html">
+      <a class="link" href="privacy.html">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v6h5M10 14h6m-6 4h6"/></svg>
         Политика конфиденциальности
       </a>
